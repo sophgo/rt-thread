@@ -1,11 +1,11 @@
-#ifndef __BOARD_MMAP__dcdc365d__
-#define __BOARD_MMAP__dcdc365d__
+#ifndef __BOARD_MMAP__c9bfaa4e__
+#define __BOARD_MMAP__c9bfaa4e__
 
-#define CONFIG_SYS_TEXT_BASE 0x83800000  /* offset 56.0MiB */
+#define CONFIG_SYS_TEXT_BASE 0x82500000  /* offset 37.0MiB */
 #define CVIMMAP_ATF_SIZE 0xa0000  /* 640.0KiB */
 #define CVIMMAP_BOOTLOGO_ADDR 0x8fe3e000  /* offset 254.2421875MiB */
 #define CVIMMAP_BOOTLOGO_SIZE 0x1c2000  /* 1.7578125MiB */
-#define CVIMMAP_CONFIG_SYS_INIT_SP_ADDR 0x83500000  /* offset 53.0MiB */
+#define CVIMMAP_CONFIG_SYS_INIT_SP_ADDR 0x82400000  /* offset 36.0MiB */
 #define CVIMMAP_CVI_MMC_SKIP_TUNING_ADDR 0x813ff800  /* offset 19.998046875MiB */
 #define CVIMMAP_CVI_MMC_SKIP_TUNING_SIZE 0x400  /* 1.0KiB */
 #define CVIMMAP_CVI_UPDATE_HEADER_ADDR 0x813ffc00  /* offset 19.9990234375MiB */
@@ -49,7 +49,8 @@
 #define CVIMMAP_SHARE_PARAM_SIZE 0x20000  /* 128.0KiB */
 #define CVIMMAP_SPL_FDT_ADDR 0x812ffc00  /* offset 18.9990234375MiB */
 #define CVIMMAP_SPL_FDT_SIZE 0x100000  /* 1.0MiB */
+#define CVIMMAP_UBOOT_RELOC_SIZE 0x1000000  /* 16.0MiB */
 #define CVIMMAP_UIMAG_ADDR 0x81400000  /* offset 20.0MiB */
-#define CVIMMAP_UIMAG_SIZE 0x400000  /* 4.0MiB */
+#define CVIMMAP_UIMAG_SIZE 0x1000000  /* 16.0MiB */
 
-#endif /* __BOARD_MMAP__dcdc365d__ */
+#endif /* __BOARD_MMAP__c9bfaa4e__ */

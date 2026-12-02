@@ -116,13 +116,14 @@ rt_mq_t main_GetMODHandle(QUEUE_HANDLE_E handle_idx)
 
 void main_create_comm_tasks(void)
 {
-	rt_hw_interrupt_install(BSP_MAILBOX_IRQ_BASE, prvQueueISR, RT_NULL,
-							"mailbox");
-	rt_hw_interrupt_umask(BSP_MAILBOX_IRQ_BASE);
-
 	for (int i = 0; i < ARRAY_SIZE(gTaskCtx); i++) {
 		TASK_INIT(i);
 	}
+
+	rt_hw_interrupt_mask(BSP_MAILBOX_IRQ_BASE);
+	rt_hw_interrupt_install(BSP_MAILBOX_IRQ_BASE, prvQueueISR, RT_NULL,
+							"mailbox");
+	rt_hw_interrupt_umask(BSP_MAILBOX_IRQ_BASE);
 }
 
 void prvCmdQuRunTask(void *parameter)
